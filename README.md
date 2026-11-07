@@ -7,7 +7,7 @@ mvn clean spring-boot:run
 # URLs
 http://localhost:8080/swagger-ui/index.html
 
-
+http://localhost:8081/job/BuzzCircle-CI/
 
 Core Features
 1. User Authentication & Profiles

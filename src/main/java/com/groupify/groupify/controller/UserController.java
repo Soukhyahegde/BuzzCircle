@@ -1,33 +1,40 @@
-package com.groupify.groupify.controller;
+    package com.groupify.groupify.controller;
 
-import com.groupify.groupify.model.Circle;
-import com.groupify.groupify.model.User;
-import com.groupify.groupify.model.Post;
-import com.groupify.groupify.dto.AuthRequest;
-import com.groupify.groupify.dto.CircleSummaryDTO;
-import com.groupify.groupify.dto.UserDTO;
-import com.groupify.groupify.repository.CircleRepository;
-import com.groupify.groupify.repository.UserRepository;
-import lombok.RequiredArgsConstructor;
-import lombok.extern.slf4j.Slf4j;
+import java.util.List;
+import java.util.Set;
 
-import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.crypto.password.PasswordEncoder;
-// import io.swagger.v3.oas.annotations.media.MediaType;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RequestPart;
+import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.multipart.MultipartFile;
-import io.swagger.v3.oas.annotations.media.*;
 
-import org.springframework.http.MediaType;
+import com.groupify.groupify.dto.AuthRequest;
+import com.groupify.groupify.dto.CircleSummaryDTO;
+import com.groupify.groupify.dto.UserDTO;
+import com.groupify.groupify.model.Post;
+import com.groupify.groupify.model.User;
+import com.groupify.groupify.repository.CircleRepository;
+import com.groupify.groupify.repository.UserRepository;
+
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
-
-import java.util.List;
-import java.util.Set;
+import io.swagger.v3.oas.annotations.media.Content;
+import io.swagger.v3.oas.annotations.media.Schema;
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 
 @Slf4j
 @RestController

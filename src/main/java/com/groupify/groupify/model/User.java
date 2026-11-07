@@ -8,7 +8,6 @@ import jakarta.persistence.*;
 import lombok.*;
 import java.util.*;
 
-
 @Entity
 @Getter
 @Setter
@@ -16,6 +15,7 @@ import java.util.*;
 @AllArgsConstructor
 @Table(name = "users")
 public class User {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -86,6 +86,5 @@ public class User {
     public void setCircles(List<Circle> circles) {
         this.circles = circles;
     }
-    
-}
 
+}
