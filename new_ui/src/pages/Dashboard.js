@@ -7,7 +7,7 @@ function Dashboard() {
   return (
     <div className="app-container">
       <Sidebar />
-      <MainFeed />
+      <MainFeed maxCircles={4} />
       <RightSidebar />
     </div>
   );
